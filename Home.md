@@ -1,1 +1,2 @@
-Welcome to the gocarcassone wiki!
+Welcome to the GoCarcassone wiki!
+# Cards
